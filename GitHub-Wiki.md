@@ -8,7 +8,7 @@
 
 在这里，我还要介绍一种编辑 GitHub Wiki 的方法，因为使用 GitHub 的用户可能更熟悉命令行，GitHub Wiki 可以借助开源工具 gollum 通过命令行提交维基页面。
 
-gollum 的 安装 和使用都比较简单，大家不妨动手试试。首先，安装 gollum 需要在终端输入以下命令：
+gollum 的 [安装](https://github.com/gollum/gollum/wiki/Installation) 和使用都比较简单，大家不妨动手试试。首先，安装 gollum 需要在终端输入以下命令：
 ```
 sudo brew install icu4c
 gem install charlock_holmes -- --with-icu-dir=/usr/local/opt/icu4c
